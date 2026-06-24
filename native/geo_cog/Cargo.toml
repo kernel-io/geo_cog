@@ -1,0 +1,17 @@
+[package]
+name = "geo_cog"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "geo_cog"
+path = "src/lib.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+rustler = "0.38"
+tiff = "0.11"
+proj4rs = { version = "0.1", features = ["crs-definitions"] }
+lerc-rs = "0.4"
+weezl = "0.1"
+flate2 = "1"
